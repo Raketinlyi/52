@@ -60,9 +60,7 @@
   }
 
   /* Упрощаем все hover эффекты */
-  *:hover {
-    transform: none !important;
-  }
+  /* Avoid disabling transforms on `*:hover` (can break transform-based centering on tap). */
 }
 
 /* Оптимизация для touch устройств */
